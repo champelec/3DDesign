@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+*.dll
+.venv/
+venv/
+keyframe_*.png
